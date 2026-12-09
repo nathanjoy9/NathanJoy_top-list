@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+
+	<style>
+		*{
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+		section, #fixed{
+			/* outline: 1px solid fuchsia; */
+			font-size: 7.5vw;
+			min-height: 100vh;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+		}
+		#fixed{
+			position: fixed;
+			top: 0; left: 0;
+			width: 100%;
+			justify-content: space-between;
+			padding: 20vh;
+		}
+
+		section:nth-of-type(1){ background: pink; color: darkblue;}
+		section:nth-of-type(2){ background: rgb(85, 19, 30); color: rgb(194, 210, 19);}
+		section:nth-of-type(3){ background: rgb(31, 109, 177); color: rgb(175, 51, 200);}
+		section:nth-of-type(4){ background: rgb(70, 169, 28); color: rgb(139, 0, 0);}
+		section:nth-of-type(5){ background: rgb(241, 114, 16); color: rgb(0, 139, 125);}
+	
+	html{ scroll-snap-type: y mandatory;}
+	section{ scroll-snap-align: center;}
+
+	</style>
+</head>
+<body>
+	<div id="fixed">
+		<h1>Is it</h1>
+		<h1>enough?</h1>
+	</div>
+	<section><h1>complicated</h1></section>
+	<section><h1>simple</h1></section>
+	<section><h1>crazy</h1></section>
+	<section><h1>beautiful</h1></section>
+	<section><h1>stupid</h1></section>
+
+	<!-- <h1>Laurie Anderson</h1>
+
+<ul>
+	<li>Is it <b>complicated</b> enough?</li>
+	<li>Is it <b>simple</b> enough? </li>
+	<li>Is it <b>crazy</b> enough? </li>
+	<li>Is it <b>beautiful</b> enough?</li>
+	<li>Is it <b>stupid</b> enough?</li>
+</ul> -->
+
+	
+</body>
+</html>
